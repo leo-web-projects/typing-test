@@ -1,0 +1,50 @@
+.user-text {
+  width: 80%;
+  justify-content: center;
+  font-family: Roboto Mono, Arial;
+  margin-top: 50px;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: hsl(240, 3%, 46%);
+}
+
+@media (max-width: 500px) {
+  .user-text {
+    width: 90%;
+    margin-top: 30px;
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+}
+
+.go-back-container {
+  display: flex;
+  justify-content: center;
+}
+
+.go-back-button {
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 15%);
+  cursor: pointer;
+}
+
+.right {
+  color: hsl(140, 63%, 57%);
+}
+
+.wrong {
+  color: hsl(354, 63%, 57%);
+}
+
+.right,
+.wrong,
+.not-done {
+  word-wrap: break-word;
+}

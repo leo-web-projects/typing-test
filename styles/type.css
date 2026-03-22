@@ -1,0 +1,48 @@
+@media (min-width: 720px) {
+  body {
+    padding: 15px 60px;
+  }
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 10px;
+  }
+}
+
+.type-data-container {
+  font-family: Roboto Mono, Arial;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.typed-text {
+  font-size: 2rem;
+  color: hsl(240, 3%, 46%);
+}
+
+.type-borders {
+  padding-top: 20px;
+  padding-bottom: 40px;
+  border-top: 1px solid hsl(240, 3%, 46%);
+  border-bottom: 1px solid hsl(240, 3%, 46%);
+}
+
+.right {
+  color: hsl(140, 63%, 57%);
+}
+
+.wrong {
+  color: hsl(354, 63%, 57%);
+}
+
+.cursor {
+  background-color: hsl(0, 0%, 15%);
+}
+
+.right,
+.wrong,
+.cursor,
+.not-done {
+  word-wrap: break-word;
+}

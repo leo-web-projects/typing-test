@@ -1,0 +1,148 @@
+.history-item {
+  border: 3px solid hsl(0, 0%, 15%);
+  border-radius: 10px;
+  width: 80%;
+  margin: 0 10% 0 10%;
+  margin-bottom: 10px;
+}
+
+.go-back-container,
+.reset-history-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.go-back-button,
+.reset-history-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 15%);
+  cursor: pointer;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.empty-text {
+  display: flex;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.data-container {
+  display: flex;
+  align-items: center;
+}
+
+.text {
+  flex: 1;
+  height: 20px;
+  overflow: hidden;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.text:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+.date-container,
+.wpm-container,
+.accuracy-container,
+.character-container,
+.instruction-text {
+  color: hsl(240, 3%, 46%);
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+  border-right: 1px solid hsl(240, 3%, 46%);
+}
+
+.instruction-text {
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+
+.delete-button-container {
+  display: flex;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-button {
+  border: none;
+  background-color: hsl(140, 63%, 57%);
+  color: black;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.date-value {
+  color: white;
+}
+
+.wpm-value {
+  color: white;
+}
+
+.accuracy-value {
+  color: hsl(354, 63%, 57%);;
+}
+
+.right {
+  color: hsl(140, 63%, 57%);
+}
+
+.wrong {
+  color: hsl(354, 63%, 57%);
+}
+
+@media (max-width: 1000px) {
+  .history-item {
+    display: block;
+    text-align: center;
+  }
+
+  .text {
+    margin-bottom: 10px;
+  }
+
+  .data-container {
+    display: flex;
+    justify-content: center;
+  }
+
+  .date-container,
+  .wpm-container,
+  .accuracy-container,
+  .character-container,
+  .delete-button-container {
+    flex: 1;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .history-item {
+    width: 100%;
+    margin: 0 0 0 0;
+  }
+}

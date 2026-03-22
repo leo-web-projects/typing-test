@@ -1,0 +1,229 @@
+/* Containers */
+.title-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.pb-container {
+  display: flex;
+}
+
+.pb-text {
+  color: hsl(240, 3%, 46%);
+  margin-left: 8px;
+  margin-right: 3px;
+}
+
+.pb-value {
+  color: white;
+}
+
+.logo-large {
+  width: 240px;
+}
+
+.values-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.scores-container {
+  display: flex;
+  align-items: center;
+}
+
+.options-container {
+  display: flex;
+  align-items: center;
+}
+
+.subcontainer {
+  display: flex;
+  justify-content: center;
+}
+
+.mode-buttons-container {
+  display: flex;
+}
+
+/* General styling */
+.header-button:hover {
+  color: hsl(210, 100%, 65%);
+  border-color: hsl(210, 100%, 65%);
+}
+
+.header-button-container:active  {
+  border: 1px solid hsl(210, 100%, 65%);
+  padding: 3px;
+  margin-right: 3px;
+}
+
+.header-button-container:active button  {
+  margin-right: 0;
+}
+
+.header-button,
+.header-select {
+  background-color: transparent;
+  color: white;
+  border: 1px solid hsl(240, 3%, 46%);
+  border-radius: 4px;
+  padding: .5em;
+  margin: 0;
+}
+
+
+/* Scores */
+.wpm-container,
+.accuracy-container {
+  border-right: 1px solid hsl(240, 3%, 46%);
+}
+
+.wpm-text,
+.accuracy-text,
+.time-text {
+  color: hsl(240, 3%, 46%);
+}
+
+.wpm-value {
+  color: hsl(0, 0%, 100%);
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.accuracy-value {
+  color: hsl(354, 63%, 57%);
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.time-value {
+  color: hsl(49, 85%, 70%);
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Options */
+.difficulty-buttons-container,
+.difficulty-select-container {
+  display: flex;
+}
+
+.difficulty-text,
+.mode-text {
+  color: hsl(240, 3%, 46%);
+  margin-right: .75em;
+}
+
+.mode-text {
+  border-left: 1px solid hsl(240, 3%, 46%);
+  margin-left: .5em;
+  padding-left: .5em;
+}
+
+.selected-button {
+  color: hsl(214, 100%, 55%);
+  border-color: hsl(214, 100%, 55%);
+}
+
+/* Media querys */
+@media (min-width: 720px) and (max-width: 1030px) {
+  .values-container {
+    display: block;
+    justify-content: center;
+  }
+
+  .scores-container {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 720px) {
+  .title-container {
+    margin-bottom: 0;
+  }
+
+  .logo-large {
+    display: none;
+  }
+
+  .pb-text-large {
+    display: none;
+  }
+
+  .scores-container {
+    margin-bottom: 15px;
+  }
+
+  .values-container {
+    display: block;
+  }
+
+  .wpm-container,
+  .accuracy-container,
+  .time-container  {
+    display: block;
+    flex: 1;
+  }
+
+  .difficulty-buttons-container,
+  .mode-buttons-container,
+  .difficulty-text,
+  .mode-text {
+    display: none;
+  }
+
+  .difficulty-select-container,
+  .mode-select-container,
+  .difficulty-select,
+  .mode-select {
+    display: flex;
+    flex: 1;
+  }
+
+  .difficulty-select {
+    margin-right: .75em;
+  }
+}
+
+
+@media (min-width: 720px) {
+  .logo-small {
+    display: none;
+  }
+
+  .pb-text-small {
+    display: none;
+  }
+
+  .wpm-container,
+  .accuracy-container,
+  .time-container  {
+    display: flex;
+    padding-left: 1em;
+    padding-right: 1em;
+    align-items: center;
+  }
+
+  .wpm-text,
+  .accuracy-text,
+  .time-text {
+    margin-right: .75em;
+  }
+
+  .difficulty-select-container,
+  .mode-select-container {
+    display: none;
+  }
+
+  .header-button {
+    margin-right: .4em;
+  }
+}
+
+.hide {
+  display: none;
+}

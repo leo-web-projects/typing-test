@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Typing Test</title>
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/type.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/results.css">
+    <link rel="shortcut icon" href="assets/images/favicon-32x32.png" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <header>
+      <div class="title-container">
+        <div>
+          <img src="assets/images/logo-large.svg" class="logo-large">
+          <img src="assets/images/logo-small.svg" class="logo-small">
+        </div>
+        <div class="pb-container">
+          <img src="assets/images/icon-personal-best.svg" alt="">
+          <div class="pb-text pb-text-large">Personal Best:</div>
+          <div class="pb-text pb-text-small">Best:</div>
+          <div class="pb-value js-pb-value">0 WPM</div>
+        </div>
+      </div>
+
+      <div class="values-container">
+        <div class="scores-container">
+          <div class="wpm-container">
+            <div class="wpm-text subcontainer">
+              WPM:
+            </div>
+            <div class="wpm-value subcontainer">
+              0
+            </div>
+          </div>
+          <div class="accuracy-container">
+            <div class="accuracy-text subcontainer">
+              Accuracy:
+            </div>
+            <div class="accuracy-value subcontainer">
+              100%
+            </div>
+          </div>
+          <div class="time-container">
+            <div class="time-text subcontainer">
+              Time:
+            </div>
+            <div class="time-value subcontainer">
+              1:00
+            </div>
+          </div>
+        </div>
+
+        <div class="options-container">
+          <p class="difficulty-text">Difficulty:</p>
+          <div class="difficulty-buttons-container">
+            <div class="header-button-container">
+              <button class="header-button js-difficulty-button selected-button"
+                data-difficulty="easy">Easy</button>
+            </div>
+            <div class="header-button-container">
+              <button class="header-button js-difficulty-button"
+                data-difficulty="medium">Medium</button>
+            </div>
+            <div class="header-button-container">
+              <button class="header-button js-difficulty-button"
+                data-difficulty="hard">Hard</button>
+            </div>
+          </div>
+          <div class="difficulty-select-container">
+            <select name="difficulty" class="header-select difficulty-select js-difficulty-select">
+              <option value="easy"selected>Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <p class="mode-text">Mode:</p>
+          <div class="mode-buttons-container">
+            <div class="header-button-container">
+              <button class="header-button js-mode-button selected-button"
+                data-mode="timed">Timed (60s)</button>
+            </div>
+            <div class="header-button-container">
+              <button class="header-button js-mode-button"
+              data-mode="passage">Passage</button>
+            </div>
+          </div>
+          <div class="mode-select-container">
+            <select name="mode" class="header-select mode-select js-mode-select">
+              <option value="timed" selected>Timed (60s)</option>
+              <option value="passage">Passage</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="type-data-container type-borders type-overlay">
+        <div class="typed-text js-typed-text"></div>
+      </div>
+
+      <div class="results-container"></div>
+    </main>
+
+    <footer>
+      <div class="test-button-container">
+        <button class="test-button js-test-button">Start</button>
+      </div>
+
+      <div class="pb-button-container">
+        <button class="pb-button test-button js-pb-button">Reset PB <img src="assets/images/icon-restart.svg" class="restart-icon"></button>
+      </div>
+
+      <button class="test-button controls-button">Controls</button>
+      <button class="test-button history-button">History</button>
+    </footer>
+
+    <script type="module" src="scripts/typing.js"></script>
+  </body>
+</html>
+
+<!--
+Funcionalidad extra:
+-Botón para reiniciar el PB
+-Controlar el test con la barra espaciadora y enter
+-Página de controles
+-Guardar el modo y dificultad en localStorage
+-Página de historial con todos los datos
+-Poder ver en qué te equivocaste en cada texto en una página externa
+-->

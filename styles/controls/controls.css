@@ -1,0 +1,43 @@
+p {
+  margin-bottom: 8px;
+}
+
+.controls-container {
+  color: hsl(240, 3%, 46%);;
+  display: block;
+  width: 40%;
+  margin: 0 30% 0 30%;
+  text-align: left;
+  border: 1px solid white;
+  padding: 5px;
+}
+
+@media (max-width: 850px) {
+  .controls-container {
+    width: 80%;
+    margin: 0 10% 0 10%;
+  }
+}
+
+.title {
+  font-weight: bold;
+}
+
+.go-back-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.go-back-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 15%);
+  cursor: pointer;
+}

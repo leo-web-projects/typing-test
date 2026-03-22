@@ -1,0 +1,140 @@
+.results-container {
+  text-align: center;
+  color: hsl(240, 3%, 46%);
+}
+
+.results-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.results-subtitle {
+  margin-bottom: 30px;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  color: hsl(240, 3%, 46%);
+}
+
+.result-container {
+  width: 100px;
+  border: 1px solid hsl(240, 3%, 46%);
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+.wpm-result-container,
+.accuracy-result-container {
+  margin-right: 16px;
+}
+
+.wpm-result-value {
+  color: hsl(0, 0%, 100%);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.accuracy-result-value {
+  color: hsl(354, 63%, 57%);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.characters-result-value {
+  white-space: nowrap;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.characters-right {
+  color: hsl(140, 63%, 57%);
+}
+
+.characters-wrong {
+  color: hsl(354, 63%, 57%);
+}
+
+/* Círculos verdes con diferente opacidad */
+.imgs-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.standard-result {
+  margin-top: 30px;
+}
+
+.high-score-result {
+  margin-top: 10px;
+}
+
+.img1,
+.img2,
+.img3 {
+  position: absolute;
+}
+
+.img1 {
+  width: 100px;
+  opacity: 0.2;
+}
+
+.img2 {
+  width: 80px;
+  opacity: 0.4;
+}
+
+.img3 {
+  width: 60px;
+}
+
+@media (max-width: 720px) {
+  .highscore-icon {
+    width: 60px;
+  }
+
+  .img1 {
+    width: 70px;
+  }
+
+  .img2 {
+    width: 50px;
+  }
+
+  .img3 {
+    width: 30px;
+  }
+
+  .standard-result {
+    margin-top: 60px;
+  }
+
+  .high-score-result {
+    margin-top: 0;
+  }
+  
+  .stats-container {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  
+  .wpm-result-container,
+  .accuracy-result-container,
+  .characters-result-container {
+    width: 70%;
+    margin: 0 17% 12px 13%;
+  }
+
+  .characters-result-text,
+  .characters-result-value {
+    flex: 1;
+  }
+}

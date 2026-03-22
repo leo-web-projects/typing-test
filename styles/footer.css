@@ -1,0 +1,72 @@
+button {
+  cursor: pointer;
+}
+
+.test-button-container {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  margin-bottom: 1px;
+}
+
+.pb-button-container {
+  display: flex;
+  justify-content: center;
+}
+
+.test-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: hsl(0, 0%, 15%);
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: white;
+}
+
+.restart-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 15%);
+}
+
+.go-again-button {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  color: hsl(0, 0%, 7%);
+
+  .restart-icon {
+    color: hsl(0, 0%, 7%);
+  }
+}
+
+.restart-icon {
+  margin-left: 6px;
+  width: 0.9rem;
+}
+
+.controls-button {
+  position: fixed;
+  bottom: 70px;
+  right: 20px;
+}
+
+.history-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
